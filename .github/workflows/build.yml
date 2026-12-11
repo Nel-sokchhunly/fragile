@@ -66,6 +66,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: fragile-${{ runner.os }}
+          retention-days: 3
           # Exact names: a fragile-* glob also matched fragile-spec.md in the checkout.
           path: |
             fragile-macos-universal.dmg
